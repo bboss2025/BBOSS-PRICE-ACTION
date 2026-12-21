@@ -1,4 +1,4 @@
-**🇬🇧 English** · [🇫🇷 Français](README.fr.md) · [🇵🇹 Português](README.pt.md) · [🇪🇸 Español](README.es.md)
+<p align="center"><a href="README.md"><img alt="🇬🇧 English" src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7_English-2ea043?style=for-the-badge"></a> <a href="README.fr.md"><img alt="🇫🇷 Français" src="https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7_Fran%C3%A7ais-30363d?style=for-the-badge"></a> <a href="README.pt.md"><img alt="🇵🇹 Português" src="https://img.shields.io/badge/%F0%9F%87%B5%F0%9F%87%B9_Portugu%C3%AAs-30363d?style=for-the-badge"></a> <a href="README.es.md"><img alt="🇪🇸 Español" src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8_Espa%C3%B1ol-30363d?style=for-the-badge"></a></p>
 
 # 📈 BBOSS PRICE ACTION
 
@@ -74,6 +74,9 @@ Don't want to set everything up yourself? Download a configuration that our team
 
 > [!TIP]
 > **Protect your capital with virtual losses (Table Custom).** In this configuration the stake increases step by step after a loss. We recommend enabling the **Table Custom** (Settings ➜ Capital management ➜ Table Custom): you choose how many **consecutive virtual losses** the bot must record before it places a real trade. Virtual trades cost nothing: they slow down and delay real entries until the market confirms. **The more virtual lines you set, the later the bot enters on your real account.** You stay in full control: add or remove lines and adjust each stake to your balance.
+
+![Table Custom: virtual lines (VIRT) first, then real lines (REAL)](images/bpa-table-custom.jpg)
+*Table Custom: the blue VIRT lines are free virtual trades; the bot only stakes real money on the red REAL lines.*
 
 💬 **Need another configuration** (smaller balance, other market, Sniper mode…)? Just ask the team on **[Telegram](https://t.me/bbosscompany_communaute)** or **[WhatsApp](https://chat.whatsapp.com/E0pUR2z5sbzGLLInQbTlNN)**: we share more configs there.
 

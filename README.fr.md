@@ -1,4 +1,4 @@
-[🇬🇧 English](README.md) · **🇫🇷 Français** · [🇵🇹 Português](README.pt.md) · [🇪🇸 Español](README.es.md)
+<p align="center"><a href="README.md"><img alt="🇬🇧 English" src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7_English-30363d?style=for-the-badge"></a> <a href="README.fr.md"><img alt="🇫🇷 Français" src="https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7_Fran%C3%A7ais-2ea043?style=for-the-badge"></a> <a href="README.pt.md"><img alt="🇵🇹 Português" src="https://img.shields.io/badge/%F0%9F%87%B5%F0%9F%87%B9_Portugu%C3%AAs-30363d?style=for-the-badge"></a> <a href="README.es.md"><img alt="🇪🇸 Español" src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8_Espa%C3%B1ol-30363d?style=for-the-badge"></a></p>
 
 # 📈 BBOSS PRICE ACTION
 
@@ -58,6 +58,9 @@ Pas envie de tout régler vous-même ? Téléchargez une configuration utilisée
 
 > [!TIP]
 > **Protégez votre capital avec les pertes virtuelles (Table Custom).** Dans cette configuration, la mise évolue palier par palier après une perte. Nous conseillons d'activer la **Table Custom** (Réglages ➜ Gestion de capital ➜ Table Custom) : vous choisissez le nombre de **pertes virtuelles consécutives** avant la mise réelle. Les trades virtuels ne coûtent rien : ils ralentissent et retardent les entrées en réel. **Plus vous mettez de lignes virtuelles, plus l'entrée en compte réel est retardée.** Vous gardez le contrôle total : ajoutez ou retirez des lignes et adaptez chaque mise à votre solde.
+
+![Table Custom : lignes virtuelles (VIRT) d'abord, puis lignes réelles (RÉEL)](images/bpa-table-custom.jpg)
+*Table Custom : les lignes bleues VIRT sont des trades virtuels gratuits ; le robot ne mise de l'argent réel que sur les lignes rouges RÉEL.*
 
 💬 **Besoin d'une autre configuration** (petit solde, autre marché, mode Sniper…) ? Demandez-la à l'équipe sur **[Telegram](https://t.me/bbosscompany_communaute)** ou **[WhatsApp](https://chat.whatsapp.com/E0pUR2z5sbzGLLInQbTlNN)** : on y partage d'autres configs.
 

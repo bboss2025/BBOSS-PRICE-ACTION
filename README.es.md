@@ -1,4 +1,4 @@
-[🇬🇧 English](README.md) · [🇫🇷 Français](README.fr.md) · [🇵🇹 Português](README.pt.md) · **🇪🇸 Español**
+<p align="center"><a href="README.md"><img alt="🇬🇧 English" src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7_English-30363d?style=for-the-badge"></a> <a href="README.fr.md"><img alt="🇫🇷 Français" src="https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7_Fran%C3%A7ais-30363d?style=for-the-badge"></a> <a href="README.pt.md"><img alt="🇵🇹 Português" src="https://img.shields.io/badge/%F0%9F%87%B5%F0%9F%87%B9_Portugu%C3%AAs-30363d?style=for-the-badge"></a> <a href="README.es.md"><img alt="🇪🇸 Español" src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8_Espa%C3%B1ol-2ea043?style=for-the-badge"></a></p>
 
 # 📈 BBOSS PRICE ACTION
 
@@ -58,6 +58,9 @@ BPA funciona en tu navegador (PC o móvil), con tu propia cuenta **Deriv**. Tú 
 
 > [!TIP]
 > **Proteja su capital con las pérdidas virtuales (Table Custom).** En esta configuración, la apuesta aumenta nivel a nivel tras una pérdida. Recomendamos activar la **Table Custom** (Ajustes ➜ Gestión de capital ➜ Table Custom): usted elige cuántas **pérdidas virtuales consecutivas** debe registrar el robot antes de la apuesta real. Las operaciones virtuales no cuestan nada: ralentizan y retrasan las entradas reales. **Cuantas más líneas virtuales ponga, más tarde entra el robot en la cuenta real.** Usted mantiene el control total: añada o quite líneas y ajuste cada apuesta a su saldo.
+
+![Table Custom: líneas virtuales (VIRT) primero, luego líneas reales (RÉEL)](images/bpa-table-custom.jpg)
+*Table Custom: las líneas azules VIRT son operaciones virtuales gratuitas; el robot solo apuesta dinero real en las líneas rojas RÉEL.*
 
 💬 **¿Necesita otra configuración?** Pídala al equipo en **[Telegram](https://t.me/bbosscompany_communaute)** o **[WhatsApp](https://chat.whatsapp.com/E0pUR2z5sbzGLLInQbTlNN)**.
 
