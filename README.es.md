@@ -1,4 +1,4 @@
-<p align="center"><a href="README.md"><img alt="🇬🇧 English" src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7_English-30363d?style=for-the-badge"></a> <a href="README.fr.md"><img alt="🇫🇷 Français" src="https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7_Fran%C3%A7ais-30363d?style=for-the-badge"></a> <a href="README.pt.md"><img alt="🇵🇹 Português" src="https://img.shields.io/badge/%F0%9F%87%B5%F0%9F%87%B9_Portugu%C3%AAs-30363d?style=for-the-badge"></a> <a href="README.es.md"><img alt="🇪🇸 Español" src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8_Espa%C3%B1ol-2ea043?style=for-the-badge"></a></p>
+<p align="center"><a href="README.md"><img alt="🇬🇧 English" src="https://img.shields.io/badge/English-30363d?style=for-the-badge"></a> <a href="README.fr.md"><img alt="🇫🇷 Français" src="https://img.shields.io/badge/Fran%C3%A7ais-30363d?style=for-the-badge"></a> <a href="README.pt.md"><img alt="🇵🇹 Português" src="https://img.shields.io/badge/Portugu%C3%AAs-30363d?style=for-the-badge"></a> <a href="README.es.md"><img alt="🇪🇸 Español" src="https://img.shields.io/badge/Espa%C3%B1ol-2ea043?style=for-the-badge"></a></p>
 
 # 📈 BBOSS PRICE ACTION
 
