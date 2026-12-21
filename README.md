@@ -4,11 +4,13 @@
 
 **The trading bot that tells you why.**
 
+A Price Action bot for **Deriv** that draws support & resistance, trades breakouts and retests, and **explains every trade in plain English**. Free for 1 year on demo, no credit card.
+
 ![Demo](https://img.shields.io/badge/Demo-1%20year%20free-2ea043) ![Real](https://img.shields.io/badge/Real-1st%20month%20free-1f6feb) ![Markets](https://img.shields.io/badge/Markets-Deriv%20·%20Synthetics%20·%20Forex-8957e5)
 
-### [🚀 Try it for free](https://www.bbosscompany.fr/app/?inscription&robot=price-action&l=en) · [▶️ Watch the presentation](https://www.youtube.com/watch?v=QMaEd8R9jWo)
+### [🚀 Try it for free](https://www.bbosscompany.fr/app/?inscription&robot=price-action&l=en) · [▶️ Watch the presentation](https://www.youtube.com/watch?v=iwpEfjx8Zlw)
 
-[![BPA Web presentation video (YouTube)](https://img.youtube.com/vi/QMaEd8R9jWo/maxresdefault.jpg)](https://www.youtube.com/watch?v=QMaEd8R9jWo)
+[![▶️ Presentation video: connect BPA in 2 minutes (YouTube)](https://img.youtube.com/vi/iwpEfjx8Zlw/maxresdefault.jpg)](https://www.youtube.com/watch?v=iwpEfjx8Zlw)
 
 ## What BPA does
 
@@ -25,6 +27,20 @@
 
 BPA runs in your browser (PC or phone) with your own **Deriv** account. You stay in control of your money: the bot never withdraws.
 
+## 🌍 Built for traders in Kenya, Nigeria and South Africa
+
+Synthetic indices on Deriv are popular across English-speaking Africa. BPA was made with these traders in mind:
+
+- **Test before you spend a shilling, a kobo or a rand:** 1-year free demo, no credit card.
+- **Your money stays in your own Deriv account.** You deposit and withdraw with the methods Deriv offers in your country; we never touch your funds.
+- **It is software, not a signal group:** you choose the market, the stake and the mode, and you can stop at any time.
+- **No more blind trading:** « The bot says… » explains every entry, so you learn price action while it trades.
+- **Runs on your phone,** in the browser, with no installation.
+- **Support in English** on WhatsApp and Telegram.
+- Live licence only if you want it: **1st live month free**, then from €19/month or €99/year. No commission on your profits.
+
+👉 Your country page: **[🇰🇪 Kenya](https://www.bbosscompany.fr/en/kenya/)** · **[🇳🇬 Nigeria](https://www.bbosscompany.fr/en/nigeria/)** · **[🇿🇦 South Africa](https://www.bbosscompany.fr/en/south-africa/)**
+
 ## Get started in 3 steps
 
 1. Sign up for free at **[bbosscompany.fr/app](https://www.bbosscompany.fr/app/?inscription&robot=price-action&l=en)**
@@ -39,6 +55,27 @@ BPA runs in your browser (PC or phone) with your own **Deriv** account. You stay
 
 > [!WARNING]
 > **Warning:** trading derivatives involves a **high risk of loss**. Only trade money you can afford to lose. Start on a demo account. See [AVERTISSEMENT-RISQUES.md](AVERTISSEMENT-RISQUES.md).
+
+## 🎁 Free ready-made configuration
+
+Don't want to set everything up yourself? Download a configuration that our team already uses and load it into BPA in one click.
+
+**[⬇️ Download LV3-250 (JSON)](configs/LV3-250_BALANCE-X1-X8-RAP-CLASSIQUE_15MIN-M5.json?raw=1)**
+
+| Setting | Value |
+|---|---|
+| Mode | Fast · 15-minute trades on M5 candles |
+| Virtual mode (VTR+) | 3 virtual trades before going live |
+| Starting stake | 0.35 |
+| Martingale | × 2.3 (max 15 steps) |
+| Profit target / Stop loss / Max stake | 250 / 250 / 250 |
+
+**How to use it:** open BPA ➜ settings ➜ import the `.json` file ➜ **test it on a demo account first**.
+
+> [!CAUTION]
+> This configuration uses a **martingale** (the stake is multiplied after a loss). A losing streak can quickly lead to large stakes. Adapt the stake and the limits to your balance, and never risk money you cannot afford to lose.
+
+💬 **Need another configuration** (smaller balance, other market, Sniper mode…)? Just ask the team on **[Telegram](https://t.me/bbosscompany_communaute)** or **[WhatsApp](https://chat.whatsapp.com/E0pUR2z5sbzGLLInQbTlNN)**: we share more configs there.
 
 ## Join the community
 

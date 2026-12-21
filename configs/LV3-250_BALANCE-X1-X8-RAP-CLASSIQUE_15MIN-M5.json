@@ -1,0 +1,1433 @@
+{
+  "version": "3.0",
+  "timestamp": "2026-12-20T18:24:04.157Z",
+  "inputs": {
+    "bpa-dr-initial-stake-amount": "0.35",
+    "bpa-dr-martingale-factor": "2.3",
+    "bpa-dr-vtrplus-n-virtual": "3",
+    "bpa-dr-du-v": "15",
+    "bpa-dr-profit-target": "250",
+    "bpa-dr-max-loss-amount": "250",
+    "bpa-dr-max-stake": "250",
+    "bpa-sen-vol-r": "2",
+    "bpa-sen-vol-saut": "10",
+    "bpa-sen-vol-pause": "5",
+    "bpa-sen-jump-r": "2.5",
+    "bpa-sen-jump-saut": "10",
+    "bpa-sen-jump-pause": "5",
+    "bpa-src-nv": "1",
+    "bpa-md-n": "3",
+    "bpa-md-pause": "1",
+    "bpa-md-max": "30",
+    "bpa-md-v4": "0.5",
+    "bpa-du-pro-v": "15",
+    "bpa-du-er-v": "10",
+    "bpa-ar-centre": "60",
+    "bpa-ar-corps": "0.3",
+    "bpa-ar-bord": "20",
+    "bpa-ar-cassure": "0.6",
+    "bpa-st-franc": "0.6",
+    "bpa-st-meche": "0.3",
+    "bpa-st-fc": "3",
+    "bpa-st-retest": "10",
+    "initial-stake-amount": "0.35",
+    "martingale-factor": "2.3",
+    "delay-losses": "1",
+    "max-stake": "250",
+    "max-steps": "15",
+    "trade-timeout": "300",
+    "early-exit-profit-threshold": "50",
+    "early-exit-loss-threshold": "50",
+    "early-exit-recovery-profit": "10",
+    "cb-caution-threshold": "3",
+    "cb-pause-threshold": "4",
+    "cb-stop-threshold": "5",
+    "cb-pause-duration": "30",
+    "trade-duration-value": "15",
+    "dm-palier-size": "2",
+    "dm-eclaireur-stake": "0.35",
+    "dm-facteur-0": "2.2",
+    "dm-facteur-1": "2.5",
+    "dm-facteur-2": "2.7",
+    "bpa-bar-asie-0": "0",
+    "bpa-bar-asie-1": "9",
+    "bpa-bar-londres-0": "8",
+    "bpa-bar-londres-1": "17",
+    "bpa-bar-ny-0": "13",
+    "bpa-bar-ny-1": "22",
+    "max-loss-amount": "250",
+    "profit-target": "250",
+    "vtr-n-real": "2",
+    "vtr-n-virtual": "3",
+    "vtrplus-n-normal": "1",
+    "vtrplus-n-virtual": "3",
+    "lvs-n-virtual": "4",
+    "ecl-n-eclaireur": "1",
+    "ecl-n-filtre": "3",
+    "tortle-seuil": "10",
+    "tortle-lv-initial": "6",
+    "tortle-lv-confirmation": "3",
+    "tortle-n": "50",
+    "tortle-max-reel": "3",
+    "obs-duration": "10",
+    "obs-wins-required": "3",
+    "continue-min-confidence": "95",
+    "sma1-period": "5",
+    "sma2-period": "13",
+    "sma3-period": "32",
+    "sma4-period": "80",
+    "lorenz-k": "8",
+    "lorenz-fenetre": "200",
+    "lorenz-bandwidth": "20",
+    "lorenz-adx-trend": "25",
+    "lorenz-adx-range": "20",
+    "lorenz-min-conf": "60",
+    "lorenz-atr-mult-global": "",
+    "lorenz-s1-start": "6",
+    "lorenz-s1-end": "12",
+    "lorenz-s1-symbols": "R_10,R_25",
+    "lorenz-s1-seuil": "55",
+    "lorenz-s1-duree": "5",
+    "lorenz-s2-start": "12",
+    "lorenz-s2-end": "18",
+    "lorenz-s2-symbols": "R_25,R_50",
+    "lorenz-s2-seuil": "60",
+    "lorenz-s2-duree": "3",
+    "lorenz-s3-symbols": "R_50,R_75",
+    "lorenz-s3-seuil": "65",
+    "lorenz-s3-duree": "2",
+    "lorenz-post-loss-boost": "10",
+    "lorenz-post-loss-cycles": "3",
+    "probability-threshold": "70",
+    "ps-min-hour": "0",
+    "ps-max-hour": "24",
+    "sante-max-age": "10000",
+    "sante-interval": "30000",
+    "ab-mnt-n": "20",
+    "ab-mnt-signal": "0.05",
+    "ab-mnt-bruit": "0.01",
+    "ab-rra-n": "30",
+    "ab-rra-bruit": "0.45",
+    "ab-rra-tendance": "0.25",
+    "ab-vta-rapide": "100",
+    "ab-vta-lent": "5000",
+    "ab-asb-n": "20",
+    "ab-asb-ratio": "1.5",
+    "ab-dsa-n": "50",
+    "ab-dsa-facteur": "3.0",
+    "ab-dsa-refroid": "10",
+    "ab-pda-n": "10",
+    "ab-pda-boost": "10",
+    "ab-pda-malus": "10",
+    "ab-fma-n": "20",
+    "ab-fma-seuil": "0.02",
+    "ab-ctmc-boost": "15",
+    "ab-ctmc-malus": "20",
+    "ab-tbc-seuil": "0.40",
+    "ab-tbc-mise": "0.5",
+    "ab-ftg-fenetre": "5000",
+    "ab-ftg-min": "3",
+    "ab-ftg-max": "50",
+    "aa-adx-period": "14",
+    "aa-adx-trend": "25",
+    "aa-adx-range": "20",
+    "aa-ema-period": "20",
+    "aa-w-regime": "40",
+    "aa-w-macro": "35",
+    "aa-w-session": "25",
+    "aa-s1-start": "6",
+    "aa-s1-end": "12",
+    "aa-s1-score": "85",
+    "aa-s2-start": "12",
+    "aa-s2-end": "18",
+    "aa-s2-score": "75",
+    "aa-s3-score": "60",
+    "cerveau-w-analyste": "20",
+    "cerveau-w-antibruit": "30",
+    "cerveau-w-stratege": "25",
+    "cerveau-w-risque": "25",
+    "cerveau-seuil-go": "70",
+    "cerveau-seuil-reduit": "50",
+    "cerveau-reduction-mise": "50",
+    "cerveau-post-loss-boost": "20",
+    "cb-hq-threshold": "80",
+    "cb-hq-max": "2",
+    "cb-lq-max": "4",
+    "cb-max-pauses": "3",
+    "ai-weight-input": "70",
+    "ia-required-trades": "20",
+    "md-adx-per": "14",
+    "md-trend": "25",
+    "md-range": "20",
+    "md-conf-min": "50",
+    "md-break": "5",
+    "md-volume-period": "60",
+    "md-volume-low": "30",
+    "md-volume-high": "60",
+    "md-obv-period": "100",
+    "md-obv-accum": "30",
+    "md-obv-distrib": "-30",
+    "md-atr-period": "14",
+    "md-atr-min": "0.5",
+    "md-atr-max": "2.0",
+    "md-atr-per": "14",
+    "md-max": "5.0",
+    "md-min": "0.5",
+    "md-sig": "60",
+    "mtf-ema-period": "21",
+    "mtf-min-consensus": "2",
+    "adx-period": "14",
+    "adx-threshold": "25",
+    "quantum-mtf-weight": "0.55",
+    "quantum-rsi-weight": "0.35",
+    "quantum-min-prob": "75",
+    "sentinel-max-danger": "30",
+    "phoenix-trigger": "2",
+    "phoenix-prob": "85",
+    "phoenix-confirm-min": "1",
+    "phoenix-trend-min": "3",
+    "phoenix-trend-window": "10",
+    "phoenix-dynconf-inc": "3",
+    "phoenix-dynconf-max": "95",
+    "phoenix-cooldown-dur": "30",
+    "phoenix-cooldown-rest": "0",
+    "atlas-lookback": "100",
+    "atlas-strength": "3",
+    "omega-threshold": "70",
+    "er-structure-window": "30",
+    "er-slope-window": "20",
+    "er-momentum-window": "15",
+    "er-pattern-window": "12",
+    "er-slope-min": "0.00015",
+    "er-dominance-min": "0.60",
+    "er-max-noise": "0.45",
+    "er-pullback-max": "0.35",
+    "er-min-ticks-between": "20",
+    "er-min-confidence": "55",
+    "tss-sma1": "5",
+    "tss-sma2": "20",
+    "tss-sma3": "50",
+    "tss-sma4": "100",
+    "ema-sma-ema-period": "50",
+    "ema-sma-sma-period": "200",
+    "ema-sma-rsi-period": "14",
+    "ema-sma-rsi-oversold": "35",
+    "ema-sma-rsi-overbought": "65",
+    "ema-sma-macd-fast": "24",
+    "ema-sma-macd-slow": "52",
+    "ema-sma-macd-signal": "18",
+    "sniper-adx-trend": "25",
+    "sniper-adx-range": "20",
+    "sniper-rsi-period": "14",
+    "sniper-ema-fast": "5",
+    "sniper-ema-mid": "20",
+    "sniper-ema-slow": "50",
+    "sniper-bb-period": "20",
+    "sniper-bb-std": "2.0",
+    "cat-a-symbols": "R_50,R_75,R_100",
+    "cat-a-duration": "2",
+    "cat-b-symbols": "R_10,R_25",
+    "cat-b-duration": "3",
+    "cat-c-symbols": "R_10,R_25",
+    "cat-c-duration": "5",
+    "cat-d-symbols": "R_25,R_50",
+    "cat-d-duration": "1",
+    "session1StartHour": "6",
+    "session1StartMinute": "0",
+    "session1EndHour": "12",
+    "session1EndMinute": "0",
+    "session1MinCQS": "65",
+    "session1MinBodyRatio": "0.55",
+    "session1MaxWickRatio": "0.35",
+    "session1MaxWickImbalance": "0.40",
+    "session1Consecutive": "1",
+    "session2StartHour": "12",
+    "session2StartMinute": "0",
+    "session2EndHour": "18",
+    "session2EndMinute": "0",
+    "session2MinCQS": "78",
+    "session2MinBodyRatio": "0.68",
+    "session2MaxWickRatio": "0.25",
+    "session2MaxWickImbalance": "0.25",
+    "session2Consecutive": "2",
+    "session3StartHour": "18",
+    "session3StartMinute": "0",
+    "session3EndHour": "6",
+    "session3EndMinute": "0",
+    "session3MinCQS": "70",
+    "session3MinBodyRatio": "0.60",
+    "session3MaxWickRatio": "0.30",
+    "session3MaxWickImbalance": "0.35",
+    "session3Consecutive": "1",
+    "hmm-candles": "200",
+    "max-ticks": "300",
+    "cooldown-sec": "10",
+    "lock-timeout-sec": "30",
+    "inactivity-min": "10",
+    "cleanup-interval-min": "5",
+    "pattern-min-confidence": "70",
+    "pattern-weight": "15",
+    "ema-fast-period": "12",
+    "ema-slow-period": "26",
+    "stoch-k-period": "14",
+    "stoch-d-period": "3",
+    "stoch-smooth": "3",
+    "stoch-overbought": "80",
+    "stoch-oversold": "20",
+    "ai-global-weight": "70",
+    "ai-min-confidence": "60",
+    "ai-required-trades": "20",
+    "seed-retirement-trades": "50",
+    "ai-min-trades-influence": "20",
+    "ia-bonus-accord": "5",
+    "ia-malus-desaccord": "5",
+    "ia-seuil-min": "65",
+    "copy-trade-duration": "60",
+    "security-level": "50",
+    "memory-boost": "10",
+    "memory-malus": "15",
+    "memory-ajust": "2",
+    "timeout-minutes": "30",
+    "timeout-reduction": "5",
+    "pool-cycles": "3",
+    "combo-max-signals": "2",
+    "autopilot-min-conf": "75",
+    "autopilot-scan": "60",
+    "autopilot-max-trades": "999999",
+    "loss-delay-1-ap": "120",
+    "loss-delay-2-ap": "300",
+    "loss-delay-3-ap": "900",
+    "app-min-pattern-score": "8",
+    "app-adx-min": "22",
+    "app-window-candles": "3",
+    "app-trade-duration": "2",
+    "app-score-doji": "12",
+    "app-score-hammer": "18",
+    "app-score-engulfing": "22",
+    "app-score-star": "28",
+    "app-score-3candles": "30",
+    "app-score-dragonfly": "20",
+    "app-score-double-doji": "25",
+    "app-sma-bonus-score": "15",
+    "autopilot-max-consecutive-losses": "2",
+    "loss-delay-1": "120",
+    "loss-delay-2": "300",
+    "loss-delay-3": "900",
+    "antipertes-minADX": "25",
+    "antipertes-minADX-val": "25",
+    "antipertes-minVolRatio": "0.7",
+    "antipertes-minVolRatio-val": "0.7",
+    "antipertes-maxVolRatio": "1.6",
+    "antipertes-maxVolRatio-val": "1.6",
+    "antipertes-structurePeriod": "10",
+    "antipertes-structurePeriod-val": "10",
+    "antipertes-minPivotDist": "25",
+    "antipertes-minPivotDist-val": "25",
+    "antipertes-minWick": "40",
+    "antipertes-minWick-val": "40",
+    "antipertes-maxBody": "50",
+    "antipertes-maxBody-val": "50",
+    "antipertes-maxImpulse": "2",
+    "antipertes-maxImpulse-val": "2.0",
+    "antipertes-minQualityScore": "80",
+    "antipertes-minQualityScore-val": "80",
+    "antipertes-weightStructure": "35",
+    "antipertes-weightStructure-val": "35",
+    "antipertes-weightMomentum": "25",
+    "antipertes-weightMomentum-val": "25",
+    "antipertes-weightVolatility": "20",
+    "antipertes-weightVolatility-val": "20",
+    "antipertes-weightTiming": "20",
+    "antipertes-weightTiming-val": "20",
+    "antipertes-durationMinMult": "0.5",
+    "antipertes-durationMinMult-val": "0.5",
+    "antipertes-durationMaxMult": "0.8",
+    "antipertes-durationMaxMult-val": "0.8",
+    "antipertes-cyclePeriod": "50",
+    "antipertes-cyclePeriod-val": "50",
+    "antipertes-maxConsecLosses": "3",
+    "antipertes-maxConsecLosses-val": "3",
+    "antipertes-pauseDuration": "30",
+    "antipertes-pauseDuration-val": "30",
+    "antipertes-fatigueWindow": "15",
+    "antipertes-fatigueWindow-val": "15",
+    "antipertes-thresholdIncrease": "10",
+    "antipertes-thresholdIncrease-val": "10",
+    "antipertes-memorySize": "10",
+    "antipertes-memorySize-val": "10",
+    "antipertes-targetTradesPerHour": "3",
+    "antipertes-targetTradesPerHour-val": "3",
+    "antipertes-maxLatency": "200",
+    "antipertes-maxLatency-val": "200"
+  },
+  "textareas": {},
+  "selects": {
+    "bpa-dr-du-u": "m",
+    "chart-symbol-select": "R_75",
+    "bpa-md-ct": "marque",
+    "bpa-md-inc": "passe",
+    "bpa-md-ut1": "1h",
+    "bpa-md-ut2": "4h",
+    "bpa-md-conf": "non",
+    "bpa-md-v4act": "marque",
+    "bpa-du-pro-u": "m",
+    "bpa-du-er-u": "m",
+    "trade-duration-unit": "m",
+    "ecl-mg-factor": "2.4",
+    "risk-profile": "medium",
+    "sentinel-mode": "GATE_AND_SIGNAL",
+    "phoenix-confirm-strats": "adx_quantum",
+    "cat-a-unit": "m",
+    "cat-b-unit": "m",
+    "cat-c-unit": "t",
+    "cat-d-unit": "h",
+    "bpa-src-vue": "tout",
+    "bpa-hd-per": "tout"
+  },
+  "checkboxes": {
+    "sma1-toggle": true,
+    "sma2-toggle": true,
+    "sma3-toggle": true,
+    "sma4-toggle": true,
+    "bpa-pa-zones-on": true,
+    "bpa-pa-figures-on": true,
+    "bpa-pa-figures-toutes": true,
+    "bpa-pa-structure-on": true,
+    "bpa-pa-evenements-on": true,
+    "bpa-pa-suivre-on": true,
+    "bpa-ar-on": true,
+    "bpa-mg-on": true,
+    "recovery-loss-enabled": false,
+    "enable-early-exit": false,
+    "enable-circuit-breaker": false,
+    "cb-enable-caution": true,
+    "cb-enable-pause": true,
+    "cb-enable-stop": true,
+    "toggle-all-forex": false,
+    "toggle-all-synthetic": false,
+    "toggle-all-jump": false,
+    "dm-enabled": false,
+    "bpa-bar-ete": true,
+    "tortle-extension": true,
+    "vtr-disable": true,
+    "vtrplus-enabled": false,
+    "enableRecoverySystem": false,
+    "sma4-enabled": true,
+    "strategy-triple_sma_sequential": true,
+    "strategy-ema_sma_200_trend_rsi_macd": true,
+    "strategy-s3_bb_reversal": true,
+    "strategy-multi_timeframe_consensus": false,
+    "strategy-adx_confirmation": false,
+    "strategy-quantum": false,
+    "strategy-sentinel_pro": true,
+    "strategy-atlas": false,
+    "strategy-e_rapidos": false,
+    "strategy-sniper_strategy": false,
+    "strategy-pattern_recognition": false,
+    "strategy-ema_stochastic": false,
+    "strategy-s1_ema_cross": false,
+    "strategy-s2_ema_cascade": false,
+    "strategy-s4_macd_stoch": false,
+    "strategy-s5_bb_squeeze": false,
+    "strategy-lorentzian_vector": false,
+    "lorenz-post-loss-pause": false,
+    "lorenz-post-loss-tick": false,
+    "enable-correlation-minutes": true,
+    "tf-1m": true,
+    "tf-5m": true,
+    "tf-15m": true,
+    "tf-30m": true,
+    "tf-1h": true,
+    "tf-4h": true,
+    "ps-enable": true,
+    "sante-enable": true,
+    "ab-enable": true,
+    "ab-ticks-enable": true,
+    "ab-mnt-enable": true,
+    "ab-rra-enable": true,
+    "ab-vta-enable": true,
+    "ab-asb-enable": true,
+    "ab-dsa-enable": true,
+    "ab-pda-enable": true,
+    "ab-fma-enable": true,
+    "ab-ctmc-enable": true,
+    "ab-tbc-enable": false,
+    "ab-ftg-enable": true,
+    "aa-enable": true,
+    "cerveau-enable": true,
+    "cb-score-enable": false,
+    "cb-progressive-enable": false,
+    "md-live-enable": false,
+    "md-enable": true,
+    "md-volume-enable": false,
+    "md-obv-enable": false,
+    "md-atr-enable": false,
+    "phoenix-confirm-enable": true,
+    "phoenix-trend-enable": true,
+    "phoenix-dynconf-enable": true,
+    "phoenix-cooldown-enable": true,
+    "tss-sma4-enabled": false,
+    "tss-cross-sma1-sma2": true,
+    "tss-cross-sma1-sma3": true,
+    "tss-cross-sma2-sma3": true,
+    "ema-sma-use-rsi": true,
+    "ema-sma-use-macd": true,
+    "sniper-enable-trending": true,
+    "sniper-enable-ranging": true,
+    "sniper-enable-breakout": true,
+    "sniper-skip-transition": false,
+    "enableCandleFilter": false,
+    "enableSession1": true,
+    "enableSession2": true,
+    "enableSession3": false,
+    "enableSmartMode": true,
+    "smartPatternLearning": true,
+    "smartSymbolRotation": true,
+    "smartAdaptiveConfidence": true,
+    "enablePatternRecognition": true,
+    "pattern-doji": true,
+    "pattern-hammer": true,
+    "pattern-shooting-star": true,
+    "pattern-morning-star": true,
+    "pattern-evening-star": true,
+    "pattern-pin-bar": true,
+    "pattern-engulfing": true,
+    "pattern-three-white-soldiers": true,
+    "pattern-three-black-crows": true,
+    "pattern-head-shoulders": false,
+    "pattern-double-top-bottom": false,
+    "pattern-triangle": false,
+    "pattern-flag-pennant": false,
+    "pattern-cup-handle": false,
+    "pattern-require-confirmation": true,
+    "enableEmaStochastic": true,
+    "ema-stoch-rule-1": true,
+    "ema-stoch-rule-2": true,
+    "ema-stoch-rule-3": true,
+    "ema-stoch-rule-4": false,
+    "ai-system-master-toggle": false,
+    "ai-influence-toggle": false,
+    "debug-enabled": true,
+    "enable-copy-trading": false,
+    "enable-correlation-ticks": false,
+    "tf-1t": false,
+    "tf-3t": false,
+    "tf-5t": false,
+    "memory-enable": true,
+    "timeout-enable": false,
+    "pool-enable": false,
+    "autopilot-enable": false,
+    "loss-delay-enabled-ap": false,
+    "hmm-enabled-ap": false,
+    "autopilot-respect-candle-filter": false,
+    "app-pattern-gate-enabled": true,
+    "app-sma-bonus-enabled": true,
+    "app-verbose-log": false,
+    "autopilot-auto-stop-enabled": false,
+    "loss-delay-enabled": false,
+    "hmm-enabled": false,
+    "enableAntiPertes": false,
+    "daily-dont-show": false
+  },
+  "radioGroups": {
+    "bpa-tc-mode-r": [
+      {
+        "id": "",
+        "value": "on",
+        "checked": true
+      }
+    ],
+    "vtr-mode": [
+      {
+        "id": "vtr-mode-off",
+        "value": "off",
+        "checked": true
+      },
+      {
+        "id": "vtr-mode-alternance",
+        "value": "alternance",
+        "checked": false
+      },
+      {
+        "id": "vtr-mode-consecutive",
+        "value": "consecutive",
+        "checked": false
+      },
+      {
+        "id": "vtr-mode-solo",
+        "value": "solo",
+        "checked": false
+      },
+      {
+        "id": "vtr-mode-eclaireur",
+        "value": "eclaireur",
+        "checked": false
+      },
+      {
+        "id": "vtr-mode-tortle",
+        "value": "tortle",
+        "checked": false
+      }
+    ],
+    "vtrplus-mg-type": [
+      {
+        "id": "",
+        "value": "classique",
+        "checked": true
+      },
+      {
+        "id": "",
+        "value": "dynamique",
+        "checked": false
+      }
+    ],
+    "lvs-mode4": [
+      {
+        "id": "",
+        "value": "4A",
+        "checked": true
+      },
+      {
+        "id": "",
+        "value": "4B",
+        "checked": false
+      }
+    ],
+    "lvs-reset-mode": [
+      {
+        "id": "",
+        "value": "A",
+        "checked": true
+      },
+      {
+        "id": "",
+        "value": "B",
+        "checked": false
+      }
+    ],
+    "tortle-wins-requis": [
+      {
+        "id": "tortle-wins-requis",
+        "value": "1",
+        "checked": true
+      },
+      {
+        "id": "",
+        "value": "2",
+        "checked": false
+      },
+      {
+        "id": "",
+        "value": "3",
+        "checked": false
+      }
+    ],
+    "recovery-action": [
+      {
+        "id": "",
+        "value": "ask",
+        "checked": true
+      },
+      {
+        "id": "",
+        "value": "observation",
+        "checked": false
+      },
+      {
+        "id": "",
+        "value": "continue",
+        "checked": false
+      },
+      {
+        "id": "",
+        "value": "pause",
+        "checked": false
+      }
+    ],
+    "lorenz-mode": [
+      {
+        "id": "lorenz-mode-solo",
+        "value": "solo",
+        "checked": false
+      },
+      {
+        "id": "lorenz-mode-combo",
+        "value": "combo",
+        "checked": true
+      }
+    ],
+    "sniper-mode": [
+      {
+        "id": "sniper-mode-solo",
+        "value": "solo",
+        "checked": true
+      },
+      {
+        "id": "sniper-mode-combo",
+        "value": "combo",
+        "checked": false
+      }
+    ],
+    "tss-mode": [
+      {
+        "id": "tss-mode-rapid",
+        "value": "rapid",
+        "checked": true
+      },
+      {
+        "id": "tss-mode-strict",
+        "value": "strict",
+        "checked": false
+      }
+    ],
+    "filterTimeframe": [
+      {
+        "id": "",
+        "value": "M1",
+        "checked": true
+      },
+      {
+        "id": "",
+        "value": "M5",
+        "checked": false
+      },
+      {
+        "id": "",
+        "value": "M15",
+        "checked": false
+      },
+      {
+        "id": "",
+        "value": "H1",
+        "checked": false
+      }
+    ],
+    "autopilot-exec-mode": [
+      {
+        "id": "autopilot-solo",
+        "value": "solo",
+        "checked": false
+      },
+      {
+        "id": "autopilot-combo",
+        "value": "combo",
+        "checked": true
+      }
+    ],
+    "autopilot-mode": [
+      {
+        "id": "",
+        "value": "SMART",
+        "checked": true
+      },
+      {
+        "id": "",
+        "value": "CONSERVATIVE",
+        "checked": false
+      },
+      {
+        "id": "",
+        "value": "AGGRESSIVE",
+        "checked": false
+      }
+    ]
+  },
+  "panels": {
+    "disc-content": {
+      "display": "block",
+      "maxHeight": "240px",
+      "classList": []
+    },
+    "serie-noire-content": {
+      "display": "block",
+      "maxHeight": "",
+      "classList": []
+    },
+    "performance-content": {
+      "display": "block",
+      "maxHeight": "320px",
+      "classList": []
+    },
+    "stb-guide-content": {
+      "display": "none",
+      "maxHeight": "",
+      "classList": []
+    },
+    "trade-content": {
+      "display": "block",
+      "maxHeight": "800px",
+      "classList": []
+    },
+    "bot-params-panel": {
+      "display": "none",
+      "maxHeight": "",
+      "classList": []
+    },
+    "recovery-exit-panel": {
+      "display": "block",
+      "maxHeight": "",
+      "classList": []
+    },
+    "marches-panel": {
+      "display": "block",
+      "maxHeight": "",
+      "classList": [
+        "bboss-pro-only"
+      ]
+    },
+    "dm-content": {
+      "display": "block",
+      "maxHeight": "0px",
+      "classList": []
+    },
+    "risk-control-panel": {
+      "display": "none",
+      "maxHeight": "",
+      "classList": []
+    },
+    "vtr-content": {
+      "display": "block",
+      "maxHeight": "800px",
+      "classList": []
+    },
+    "risk-profile-panel": {
+      "display": "none",
+      "maxHeight": "",
+      "classList": [
+        "bboss-pro-only"
+      ]
+    },
+    "bboss-antibruit-panel": {
+      "display": "none",
+      "maxHeight": "",
+      "classList": []
+    },
+    "bboss-analyste-panel": {
+      "display": "none",
+      "maxHeight": "",
+      "classList": []
+    },
+    "ia-panel-content": {
+      "display": "none",
+      "maxHeight": "",
+      "classList": [
+        "strategy-panel"
+      ]
+    },
+    "md-live-panel": {
+      "display": "block",
+      "maxHeight": "",
+      "classList": [
+        "panel",
+        "bg-[#1A2332]",
+        "p-4",
+        "rounded-lg",
+        "shadow-lg",
+        "border-2",
+        "border-[#10D9A0]",
+        "mt-6",
+        "bboss-pro-only",
+        "bpa-pli-ferme"
+      ]
+    },
+    "md-live-content": {
+      "display": "none",
+      "maxHeight": "0px",
+      "classList": []
+    },
+    "md-live-score-panel": {
+      "display": "block",
+      "maxHeight": "",
+      "classList": [
+        "mt-3",
+        "p-4",
+        "bg-gradient-to-br",
+        "from-[#0B1628]",
+        "to-[#1A2332]",
+        "rounded-lg",
+        "border-2",
+        "border-[#10D9A0]",
+        "transition-all",
+        "duration-500"
+      ]
+    },
+    "md-content": {
+      "display": "block",
+      "maxHeight": "0px",
+      "classList": []
+    },
+    "smart-mode-panel": {
+      "display": "none",
+      "maxHeight": "",
+      "classList": []
+    },
+    "ia-content-panel": {
+      "display": "block",
+      "maxHeight": "",
+      "classList": [
+        "bboss-pro-only"
+      ]
+    },
+    "copy-trading-panel": {
+      "display": "block",
+      "maxHeight": "",
+      "classList": []
+    },
+    "bboss-security-panel": {
+      "display": "block",
+      "maxHeight": "",
+      "classList": []
+    },
+    "autopilot-content": {
+      "display": "block",
+      "maxHeight": "0px",
+      "classList": []
+    },
+    "autopilot-advanced-content": {
+      "display": "block",
+      "maxHeight": "",
+      "classList": []
+    },
+    "antipertes-panel-content": {
+      "display": "block",
+      "maxHeight": "",
+      "classList": [
+        "strategy-panel"
+      ]
+    },
+    "antipertes-features": {
+      "display": "none",
+      "maxHeight": "",
+      "classList": []
+    }
+  },
+  "elements": {
+    "btn-tf-5m": {
+      "classList": [
+        "tf-btn",
+        "active"
+      ]
+    },
+    "early-exit-settings": {
+      "classList": [
+        "hidden",
+        "mb-3",
+        "p-3",
+        "bg-[#0B1628]",
+        "rounded",
+        "border",
+        "border-[#FF9500]"
+      ]
+    },
+    "cb-params": {
+      "classList": [
+        "hidden",
+        "mt-2",
+        "p-2",
+        "bg-[#0B1628]",
+        "rounded",
+        "border",
+        "border-[#BB86FC]",
+        "text-xs"
+      ]
+    },
+    "vtr-panel-alternance": {
+      "classList": [
+        "hidden"
+      ]
+    },
+    "vtr-panel-consecutive": {
+      "classList": [
+        "hidden"
+      ]
+    },
+    "vtr-panel-solo": {
+      "classList": [
+        "hidden"
+      ]
+    },
+    "vtr-panel-eclaireur": {
+      "classList": [
+        "hidden"
+      ]
+    },
+    "vtr-panel-tortle": {
+      "classList": [
+        "hidden"
+      ]
+    },
+    "vtr-disable": {
+      "classList": [
+        "hidden"
+      ]
+    },
+    "vtrplus-enabled": {
+      "classList": [
+        "hidden"
+      ]
+    },
+    "vtrplus-badge": {
+      "classList": [
+        "hidden"
+      ]
+    },
+    "sniper-combo-hint": {
+      "classList": [
+        "hidden",
+        "mt-2",
+        "p-2",
+        "bg-[#10D9A0]/10",
+        "rounded",
+        "border",
+        "border-[#10D9A0]/30",
+        "text-xs",
+        "text-[#10D9A0]"
+      ]
+    },
+    "sniper-status": {
+      "textContent": "\n                    \n                ",
+      "classList": [
+        "hidden",
+        "mt-2",
+        "p-2",
+        "bg-[#0B1628]",
+        "rounded",
+        "border",
+        "border-[#10D9A0]",
+        "text-center"
+      ]
+    },
+    "md-live-signal-alert": {
+      "classList": [
+        "mt-2",
+        "p-2",
+        "bg-[#10D9A0]",
+        "bg-opacity-20",
+        "border-2",
+        "border-[#10D9A0]",
+        "rounded-lg",
+        "text-center",
+        "hidden"
+      ]
+    },
+    "e_rapidos-params": {
+      "classList": [
+        "strategy-panel",
+        "active",
+        "p-4",
+        "bg-[#1A2332]"
+      ]
+    },
+    "triple_sma_sequential-params": {
+      "classList": [
+        "strategy-panel",
+        "active",
+        "p-4",
+        "bg-[#1A2332]"
+      ]
+    },
+    "ema_sma_200_trend_rsi_macd-params": {
+      "classList": [
+        "strategy-panel",
+        "active",
+        "p-4",
+        "bg-[#1A2332]"
+      ]
+    },
+    "sniper_strategy-params": {
+      "classList": [
+        "strategy-panel",
+        "active",
+        "p-4",
+        "bg-[#1A2332]"
+      ]
+    },
+    "autopilot-solo-hint": {
+      "classList": [
+        "hidden",
+        "text-xs",
+        "text-[#FF9500]",
+        "bg-[#FF9500]/10",
+        "p-2",
+        "rounded",
+        "mb-3"
+      ]
+    },
+    "autopilot-badge": {
+      "textContent": "○ INACTIVE",
+      "classList": [
+        "px-3",
+        "py-1",
+        "bg-gray-600",
+        "text-white",
+        "rounded-full",
+        "text-xs",
+        "font-bold"
+      ]
+    },
+    "current-mode-badge": {
+      "textContent": "DÉMO",
+      "classList": [
+        "px-3",
+        "py-1",
+        "rounded",
+        "text-xs",
+        "font-bold",
+        "bg-[#10D9A0]",
+        "text-[#0B1628]"
+      ]
+    },
+    "cb-status": {
+      "textContent": "🟢",
+      "classList": [
+        "font-bold",
+        "text-[#10D9A0]"
+      ]
+    },
+    "copy-status": {
+      "textContent": "🔴 Inactif",
+      "classList": [
+        "mb-2",
+        "p-2",
+        "bg-[#0B1628]",
+        "rounded",
+        "text-xs"
+      ]
+    },
+    "lv-status": {
+      "textContent": "Mode: Q-TREND MARTINGALE x2.3 | Pertes: 2 | Mise: 1.85 USD",
+      "classList": [
+        "lv-status",
+        "real"
+      ]
+    }
+  },
+  "symbolCheckboxes": {
+    "frxEURUSD": false,
+    "frxGBPUSD": false,
+    "frxUSDJPY": false,
+    "frxUSDCHF": false,
+    "frxAUDUSD": false,
+    "frxUSDCAD": false,
+    "frxNZDUSD": false,
+    "frxEURGBP": false,
+    "frxEURJPY": false,
+    "frxGBPJPY": false,
+    "frxEURAUD": false,
+    "frxAUDJPY": false,
+    "frxEURCHF": false,
+    "frxGBPCHF": false,
+    "R_10": true,
+    "R_25": true,
+    "R_50": true,
+    "R_75": true,
+    "R_100": true,
+    "JD10": true,
+    "JD25": true,
+    "JD50": true,
+    "JD75": true,
+    "JD100": true
+  },
+  "runtimeState": {
+    "currentTimeframe": "5m",
+    "vtrMode": "off",
+    "lvsEnabled": false,
+    "eclaireurEnabled": false,
+    "patternAIEnabled": false,
+    "sentimentAIEnabled": false,
+    "volatilityAIEnabled": false,
+    "metaAIEnabled": false,
+    "aiSystemEnabled": false,
+    "aiInfluenceEnabled": false,
+    "aiMinTrades": 20,
+    "probabilityThreshold": "70"
+  },
+  "bpa": {
+    "format": "BPA-CFG-1",
+    "bot": "BBOSS PRICE ACTION",
+    "version": "Version EMA + Bollinger RSI + HISTO · build 2811-67a9",
+    "mode": "RAPIDE",
+    "modeP": {
+      "RAPIDE": {
+        "ct": "marque",
+        "inc": "passe",
+        "conf": "non",
+        "n": 3,
+        "pause": 1,
+        "max": 30,
+        "ut1": "1h",
+        "ut2": "4h",
+        "v4": 0.5,
+        "v4act": "marque"
+      },
+      "EQUILIBRE": {
+        "ct": "ut1",
+        "inc": "passe",
+        "conf": "A",
+        "n": 3,
+        "pause": 2,
+        "max": 10,
+        "ut1": "1h",
+        "ut2": "4h",
+        "v4": 0.5,
+        "v4act": "refus"
+      },
+      "SNIPER": {
+        "ct": "ut1ut2",
+        "inc": "refus",
+        "conf": "A+",
+        "n": 3,
+        "pause": 5,
+        "max": 4,
+        "ut1": "1h",
+        "ut2": "4h",
+        "v4": 0.5,
+        "v4act": "refus"
+      }
+    },
+    "source": "CL",
+    "sourceNv": {
+      "RAPIDE": 1,
+      "EQUILIBRE": 1,
+      "SNIPER": 1
+    },
+    "dureeER": {
+      "v": 10,
+      "u": "m"
+    },
+    "plis": {
+      "bpa-md-carte": true,
+      "t:_Capital_Management_VTR_Martingale_Reset": true,
+      "t:_Paramètres_des_Stratégies": true,
+      "bpa-pr-carte": true,
+      "bpa-u4-strat": true,
+      "t:_Market_Detection_Intelligence_ADX_ATR_C": true,
+      "bpa-pa-sma": true,
+      "journal": true,
+      "bpa-pa-liens": true,
+      "bpa-pr-series": false,
+      "bpa-jn-res": false,
+      "bpa-src-stats": false
+    },
+    "limiteSession": false,
+    "capital": "off",
+    "serieNoire": {
+      "reglages": {
+        "plafond": 13,
+        "seuil": 6,
+        "seuilProp": 3,
+        "propMax": 3
+      },
+      "fenetre": {
+        "ouvert": false,
+        "min": false,
+        "x": null,
+        "y": null,
+        "w": 440,
+        "h": 560
+      }
+    },
+    "uniteTemps": {
+      "lecture": "ANC",
+      "uteEntree": "5m"
+    },
+    "tableCust": {
+      "v": 1,
+      "L": [
+        {
+          "t": "V",
+          "m": null,
+          "on": false
+        },
+        {
+          "t": "V",
+          "m": null,
+          "on": false
+        },
+        {
+          "t": "V",
+          "m": null,
+          "on": false
+        },
+        {
+          "t": "V",
+          "m": null,
+          "on": false
+        },
+        {
+          "t": "V",
+          "m": null,
+          "on": false
+        },
+        {
+          "t": "V",
+          "m": 1,
+          "on": false
+        },
+        {
+          "t": "V",
+          "m": 3,
+          "on": false
+        },
+        {
+          "t": "V",
+          "m": 9,
+          "on": false
+        },
+        {
+          "t": "V",
+          "m": 100,
+          "on": false
+        },
+        {
+          "t": "V",
+          "m": 0.35,
+          "on": true
+        },
+        {
+          "t": "V",
+          "m": 0.35,
+          "on": true
+        },
+        {
+          "t": "V",
+          "m": 0.81,
+          "on": true
+        },
+        {
+          "t": "R",
+          "m": 0.35,
+          "on": true
+        },
+        {
+          "t": "R",
+          "m": 0.81,
+          "on": true
+        },
+        {
+          "t": "R",
+          "m": 1.85,
+          "on": true
+        },
+        {
+          "t": "R",
+          "m": 4.26,
+          "on": true
+        },
+        {
+          "t": "R",
+          "m": 9.79,
+          "on": true
+        },
+        {
+          "t": "R",
+          "m": 22.53,
+          "on": true
+        },
+        {
+          "t": "R",
+          "m": 51.81,
+          "on": true
+        },
+        {
+          "t": "R",
+          "m": 119.17,
+          "on": true
+        }
+      ]
+    },
+    "tableCustMode": {
+      "actif": true,
+      "memo": {
+        "cm": "off",
+        "ee": false,
+        "rl": false,
+        "rs": false
+      }
+    },
+    "tripleSmaTf": {
+      "valide": true,
+      "tf": "5m",
+      "p": [
+        5,
+        13,
+        32,
+        80
+      ],
+      "f4": true,
+      "seuil": 70,
+      "du": {
+        "v": 1,
+        "u": "h"
+      }
+    },
+    "emaRepli": {
+      "syn": {
+        "tf": "5m",
+        "e": [
+          20,
+          50
+        ],
+        "h1": true,
+        "conf": true,
+        "rsi": {
+          "on": true,
+          "p": 14,
+          "bas": 30,
+          "haut": 70
+        },
+        "macd": {
+          "on": false,
+          "f": 12,
+          "s": 26,
+          "g": 9
+        },
+        "du": {
+          "v": 1,
+          "u": "h"
+        }
+      },
+      "fx": {
+        "tf": "15m",
+        "e": [
+          20,
+          50
+        ],
+        "h1": true,
+        "conf": true,
+        "rsi": {
+          "on": true,
+          "p": 14,
+          "bas": 30,
+          "haut": 70
+        },
+        "macd": {
+          "on": false,
+          "f": 12,
+          "s": 26,
+          "g": 9
+        },
+        "du": {
+          "v": 1,
+          "u": "h"
+        }
+      }
+    },
+    "bollRsi": {
+      "tf": "5m",
+      "du": {
+        "v": 120,
+        "u": "m"
+      },
+      "adx": 100,
+      "p": 20,
+      "k": 2,
+      "rsi": {
+        "p": 14,
+        "bas": 30,
+        "haut": 70
+      },
+      "fx": false
+    }
+  }
+}

@@ -6,9 +6,9 @@
 
 ![Demo](https://img.shields.io/badge/Demo-1%20año%20gratis-2ea043) ![Real](https://img.shields.io/badge/Real-1er%20mes%20gratis-1f6feb) ![Mercados](https://img.shields.io/badge/Mercados-Deriv%20·%20Sintéticos%20·%20Forex-8957e5)
 
-### [🚀 Probar gratis](https://www.bbosscompany.fr/app/?inscription&robot=price-action&l=es) · [▶️ Ver la presentación](https://www.youtube.com/watch?v=QMaEd8R9jWo)
+### [🚀 Probar gratis](https://www.bbosscompany.fr/app/?inscription&robot=price-action&l=es) · [▶️ Ver la presentación](https://www.youtube.com/watch?v=iwpEfjx8Zlw)
 
-[![Vídeo de presentación BPA Web (YouTube)](https://img.youtube.com/vi/QMaEd8R9jWo/maxresdefault.jpg)](https://www.youtube.com/watch?v=QMaEd8R9jWo)
+[![▶️ Vídeo de presentación: conectar BPA en 2 minutos (YouTube)](https://img.youtube.com/vi/iwpEfjx8Zlw/maxresdefault.jpg)](https://www.youtube.com/watch?v=iwpEfjx8Zlw)
 
 ## Lo que hace BPA
 
@@ -39,6 +39,27 @@ BPA funciona en tu navegador (PC o móvil), con tu propia cuenta **Deriv**. Tú 
 
 > [!WARNING]
 > **Advertencia:** operar con derivados implica un **alto riesgo de pérdida**. Invierte solo el dinero que puedas permitirte perder. Empieza en demo. Ver [AVERTISSEMENT-RISQUES.md](AVERTISSEMENT-RISQUES.md).
+
+## 🎁 Configuración lista para usar (gratis)
+
+¿No quiere ajustarlo todo usted mismo? Descargue una configuración que usa nuestro equipo y cárguela en BPA con un clic.
+
+**[⬇️ Descargar LV3-250 (JSON)](configs/LV3-250_BALANCE-X1-X8-RAP-CLASSIQUE_15MIN-M5.json?raw=1)**
+
+| Ajuste | Valor |
+|---|---|
+| Modo | Rápido · operaciones de 15 minutos en velas M5 |
+| Modo virtual (VTR+) | 3 operaciones virtuales antes del real |
+| Apuesta inicial | 0,35 |
+| Martingala | × 2,3 (máx. 15 niveles) |
+| Objetivo / Pérdida máx. / Apuesta máx. | 250 / 250 / 250 |
+
+**Cómo usarla:** abra BPA ➜ ajustes ➜ importe el archivo `.json` ➜ **pruebe primero en una cuenta demo**.
+
+> [!CAUTION]
+> Esta configuración usa **martingala** (la apuesta se multiplica tras una pérdida). Una racha de pérdidas puede subir mucho las apuestas. Adapte la apuesta y los límites a su saldo y nunca arriesgue dinero que no pueda perder.
+
+💬 **¿Necesita otra configuración?** Pídala al equipo en **[Telegram](https://t.me/bbosscompany_communaute)** o **[WhatsApp](https://chat.whatsapp.com/E0pUR2z5sbzGLLInQbTlNN)**.
 
 ## Únete a la comunidad
 

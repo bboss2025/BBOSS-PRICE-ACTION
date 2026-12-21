@@ -6,9 +6,9 @@
 
 ![Démo](https://img.shields.io/badge/Démo-1%20an%20gratuit-2ea043) ![Réel](https://img.shields.io/badge/Réel-1er%20mois%20offert-1f6feb) ![Marchés](https://img.shields.io/badge/Marchés-Deriv%20·%20Synthétiques%20·%20Forex-8957e5)
 
-### [🚀 Essayer gratuitement](https://www.bbosscompany.fr/app/?inscription&robot=price-action) · [▶️ Voir la présentation](https://www.youtube.com/watch?v=QMaEd8R9jWo)
+### [🚀 Essayer gratuitement](https://www.bbosscompany.fr/app/?inscription&robot=price-action) · [▶️ Voir la présentation](https://www.youtube.com/watch?v=iwpEfjx8Zlw)
 
-[![Vidéo de présentation BPA Web (YouTube)](https://img.youtube.com/vi/QMaEd8R9jWo/maxresdefault.jpg)](https://www.youtube.com/watch?v=QMaEd8R9jWo)
+[![▶️ Vidéo de présentation : connecter BPA en 2 minutes (YouTube)](https://img.youtube.com/vi/iwpEfjx8Zlw/maxresdefault.jpg)](https://www.youtube.com/watch?v=iwpEfjx8Zlw)
 
 ## Ce que fait BPA
 
@@ -39,6 +39,27 @@ BPA fonctionne dans votre navigateur (PC ou téléphone), avec votre propre comp
 
 > [!WARNING]
 > **Avertissement :** le trading de produits dérivés comporte un **risque élevé de perte**. N'investissez que l'argent que vous pouvez vous permettre de perdre. Testez d'abord en démo. Voir [AVERTISSEMENT-RISQUES.md](AVERTISSEMENT-RISQUES.md).
+
+## 🎁 Configuration prête à l'emploi (gratuite)
+
+Pas envie de tout régler vous-même ? Téléchargez une configuration utilisée par notre équipe et chargez-la dans BPA en un clic.
+
+**[⬇️ Télécharger LV3-250 (JSON)](configs/LV3-250_BALANCE-X1-X8-RAP-CLASSIQUE_15MIN-M5.json?raw=1)**
+
+| Réglage | Valeur |
+|---|---|
+| Mode | Rapide · trades de 15 minutes sur bougies M5 |
+| Mode virtuel (VTR+) | 3 trades virtuels avant de passer en réel |
+| Mise de départ | 0,35 |
+| Martingale | × 2,3 (15 paliers max) |
+| Objectif / Perte max / Mise max | 250 / 250 / 250 |
+
+**Mode d'emploi :** ouvrez BPA ➜ réglages ➜ importez le fichier `.json` ➜ **testez d'abord sur un compte démo**.
+
+> [!CAUTION]
+> Cette configuration utilise une **martingale** (la mise est multipliée après une perte). Une série de pertes peut vite faire monter les mises. Adaptez la mise et les limites à votre solde, et ne risquez jamais l'argent que vous ne pouvez pas perdre.
+
+💬 **Besoin d'une autre configuration** (petit solde, autre marché, mode Sniper…) ? Demandez-la à l'équipe sur **[Telegram](https://t.me/bbosscompany_communaute)** ou **[WhatsApp](https://chat.whatsapp.com/E0pUR2z5sbzGLLInQbTlNN)** : on y partage d'autres configs.
 
 ## Rejoignez la communauté
 
