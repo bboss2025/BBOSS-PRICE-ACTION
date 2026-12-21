@@ -56,8 +56,8 @@ BPA funciona en tu navegador (PC o móvil), con tu propia cuenta **Deriv**. Tú 
 
 **Cómo usarla:** abra BPA ➜ ajustes ➜ importe el archivo `.json` ➜ **pruebe primero en una cuenta demo**.
 
-> [!CAUTION]
-> Esta configuración usa **martingala** (la apuesta se multiplica tras una pérdida). Una racha de pérdidas puede subir mucho las apuestas. Adapte la apuesta y los límites a su saldo y nunca arriesgue dinero que no pueda perder.
+> [!TIP]
+> **Proteja su capital con las pérdidas virtuales (Table Custom).** En esta configuración, la apuesta aumenta nivel a nivel tras una pérdida. Recomendamos activar la **Table Custom** (Ajustes ➜ Gestión de capital ➜ Table Custom): usted elige cuántas **pérdidas virtuales consecutivas** debe registrar el robot antes de la apuesta real. Las operaciones virtuales no cuestan nada: ralentizan y retrasan las entradas reales. **Cuantas más líneas virtuales ponga, más tarde entra el robot en la cuenta real.** Usted mantiene el control total: añada o quite líneas y ajuste cada apuesta a su saldo.
 
 💬 **¿Necesita otra configuración?** Pídala al equipo en **[Telegram](https://t.me/bbosscompany_communaute)** o **[WhatsApp](https://chat.whatsapp.com/E0pUR2z5sbzGLLInQbTlNN)**.
 

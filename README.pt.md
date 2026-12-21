@@ -56,8 +56,8 @@ Não quer configurar tudo sozinho? Baixe uma configuração usada pela nossa equ
 
 **Como usar:** abra o BPA ➜ configurações ➜ importe o arquivo `.json` ➜ **teste primeiro numa conta demo**.
 
-> [!CAUTION]
-> Esta configuração usa **martingale** (a aposta é multiplicada após uma perda). Uma sequência de perdas pode aumentar muito as apostas. Adapte a aposta e os limites ao seu saldo e nunca arrisque dinheiro que não pode perder.
+> [!TIP]
+> **Proteja o seu capital com as perdas virtuais (Table Custom).** Nesta configuração, a aposta aumenta nível a nível após uma perda. Recomendamos ativar a **Table Custom** (Configurações ➜ Gestão de capital ➜ Table Custom): você escolhe quantas **perdas virtuais consecutivas** o robô deve registrar antes da aposta real. As operações virtuais não custam nada: elas desaceleram e atrasam as entradas reais. **Quanto mais linhas virtuais, mais tarde o robô entra na conta real.** Você mantém o controle total: adicione ou remova linhas e ajuste cada aposta ao seu saldo.
 
 💬 **Precisa de outra configuração?** Peça à equipe no **[Telegram](https://t.me/bbosscompany_communaute)** ou no **[WhatsApp](https://chat.whatsapp.com/E0pUR2z5sbzGLLInQbTlNN)**.
 

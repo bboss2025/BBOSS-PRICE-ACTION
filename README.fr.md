@@ -56,8 +56,8 @@ Pas envie de tout régler vous-même ? Téléchargez une configuration utilisée
 
 **Mode d'emploi :** ouvrez BPA ➜ réglages ➜ importez le fichier `.json` ➜ **testez d'abord sur un compte démo**.
 
-> [!CAUTION]
-> Cette configuration utilise une **martingale** (la mise est multipliée après une perte). Une série de pertes peut vite faire monter les mises. Adaptez la mise et les limites à votre solde, et ne risquez jamais l'argent que vous ne pouvez pas perdre.
+> [!TIP]
+> **Protégez votre capital avec les pertes virtuelles (Table Custom).** Dans cette configuration, la mise évolue palier par palier après une perte. Nous conseillons d'activer la **Table Custom** (Réglages ➜ Gestion de capital ➜ Table Custom) : vous choisissez le nombre de **pertes virtuelles consécutives** avant la mise réelle. Les trades virtuels ne coûtent rien : ils ralentissent et retardent les entrées en réel. **Plus vous mettez de lignes virtuelles, plus l'entrée en compte réel est retardée.** Vous gardez le contrôle total : ajoutez ou retirez des lignes et adaptez chaque mise à votre solde.
 
 💬 **Besoin d'une autre configuration** (petit solde, autre marché, mode Sniper…) ? Demandez-la à l'équipe sur **[Telegram](https://t.me/bbosscompany_communaute)** ou **[WhatsApp](https://chat.whatsapp.com/E0pUR2z5sbzGLLInQbTlNN)** : on y partage d'autres configs.
 

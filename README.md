@@ -72,8 +72,8 @@ Don't want to set everything up yourself? Download a configuration that our team
 
 **How to use it:** open BPA ➜ settings ➜ import the `.json` file ➜ **test it on a demo account first**.
 
-> [!CAUTION]
-> This configuration uses a **martingale** (the stake is multiplied after a loss). A losing streak can quickly lead to large stakes. Adapt the stake and the limits to your balance, and never risk money you cannot afford to lose.
+> [!TIP]
+> **Protect your capital with virtual losses (Table Custom).** In this configuration the stake increases step by step after a loss. We recommend enabling the **Table Custom** (Settings ➜ Capital management ➜ Table Custom): you choose how many **consecutive virtual losses** the bot must record before it places a real trade. Virtual trades cost nothing: they slow down and delay real entries until the market confirms. **The more virtual lines you set, the later the bot enters on your real account.** You stay in full control: add or remove lines and adjust each stake to your balance.
 
 💬 **Need another configuration** (smaller balance, other market, Sniper mode…)? Just ask the team on **[Telegram](https://t.me/bbosscompany_communaute)** or **[WhatsApp](https://chat.whatsapp.com/E0pUR2z5sbzGLLInQbTlNN)**: we share more configs there.
 
