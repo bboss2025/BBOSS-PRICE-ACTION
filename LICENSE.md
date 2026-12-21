@@ -1,3 +1,11 @@
+**English**
+
+ Free to use with a valid licence key. Proprietary software: copying, modifying, decompiling, redistributing, reselling or bypassing the licence check is prohibited without written permission from BBOSS COMPANY SARL. No warranty; no liability for trading losses.
+
+---
+
+**Français**
+
 # Licence propriétaire — BBOSS PRICE ACTION
 
 © 2026 BBOSS COMPANY SARL. Tous droits réservés.
@@ -7,7 +15,3 @@
 3. **Interdictions.** Il est interdit de copier, modifier, décompiler, désobfusquer ou redistribuer le Logiciel, de contourner ou désactiver sa vérification de licence, ou de le revendre ou le louer, sauf accord écrit de BBOSS COMPANY SARL.
 4. **Licence révocable.** BBOSS COMPANY peut suspendre ou retirer une licence en cas de non-respect de ces règles.
 5. **Aucune garantie.** Le Logiciel est fourni « tel quel ». BBOSS COMPANY SARL ne garantit aucun résultat et n'est pas responsable des pertes de trading. Voir [AVERTISSEMENT-RISQUES.md](AVERTISSEMENT-RISQUES.md).
-
----
-
-*English:* Free to use with a valid licence key. Proprietary software: copying, modifying, decompiling, redistributing, reselling or bypassing the licence check is prohibited without written permission from BBOSS COMPANY SARL. No warranty; no liability for trading losses.
